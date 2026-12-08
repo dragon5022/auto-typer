@@ -1,0 +1,4 @@
+# Build outputs (produced by build.bat)
+*.exe
+*.pdb
+tests/bin/
